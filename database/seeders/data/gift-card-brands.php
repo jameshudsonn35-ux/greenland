@@ -1,0 +1,28 @@
+<?php
+
+return [
+    ['code' => 'ADIDAS', 'name' => 'Adidas', 'slug' => 'adidas', 'category' => 'retail', 'image' => 'adidas.svg', 'color' => '#111827'],
+    ['code' => 'AIRBNB', 'name' => 'Airbnb', 'slug' => 'airbnb', 'category' => 'travel', 'image' => 'airbnb.svg', 'color' => '#ff5a5f'],
+    ['code' => 'AMERICAN_EXPRESS', 'name' => 'American Express', 'slug' => 'american-express', 'category' => 'prepaid', 'image' => 'americanexpress.svg', 'color' => '#2e77bc'],
+    ['code' => 'APPLE', 'name' => 'Apple', 'slug' => 'apple', 'category' => 'prepaid', 'image' => 'apple.svg', 'color' => '#1f2937'],
+    ['code' => 'DOORDASH', 'name' => 'DoorDash', 'slug' => 'doordash', 'category' => 'retail', 'image' => 'doordash.svg', 'color' => '#eb1700'],
+    ['code' => 'EBAY', 'name' => 'eBay', 'slug' => 'ebay', 'category' => 'retail', 'image' => 'ebay.svg', 'color' => '#3665f3'],
+    ['code' => 'ETSY', 'name' => 'Etsy', 'slug' => 'etsy', 'category' => 'retail', 'image' => 'etsy.svg', 'color' => '#f1641e'],
+    ['code' => 'GOOGLE_PLAY', 'name' => 'Google Play', 'slug' => 'google-play', 'category' => 'gaming', 'image' => 'googleplay.svg', 'color' => '#01875f'],
+    ['code' => 'IKEA', 'name' => 'IKEA', 'slug' => 'ikea', 'category' => 'retail', 'image' => 'ikea.svg', 'color' => '#0058a3'],
+    ['code' => 'MACYS', 'name' => "Macy's", 'slug' => 'macys', 'category' => 'retail', 'image' => 'macys.svg', 'color' => '#e21a2c'],
+    ['code' => 'MASTERCARD', 'name' => 'Mastercard', 'slug' => 'mastercard', 'category' => 'prepaid', 'image' => 'mastercard.svg', 'color' => '#eb001b'],
+    ['code' => 'NETFLIX', 'name' => 'Netflix', 'slug' => 'netflix', 'category' => 'entertainment', 'image' => 'netflix.svg', 'color' => '#e50914'],
+    ['code' => 'NIKE', 'name' => 'Nike', 'slug' => 'nike', 'category' => 'retail', 'image' => 'nike.svg', 'color' => '#111827'],
+    ['code' => 'PLAYSTATION', 'name' => 'PlayStation', 'slug' => 'playstation', 'category' => 'gaming', 'image' => 'playstation.svg', 'color' => '#003791'],
+    ['code' => 'RAZER', 'name' => 'Razer Gold', 'slug' => 'razer', 'category' => 'gaming', 'image' => 'razer.svg', 'color' => '#44d62c'],
+    ['code' => 'ROBLOX', 'name' => 'Roblox', 'slug' => 'roblox', 'category' => 'gaming', 'image' => 'roblox.svg', 'color' => '#e2231a'],
+    ['code' => 'SPOTIFY', 'name' => 'Spotify', 'slug' => 'spotify', 'category' => 'entertainment', 'image' => 'spotify.svg', 'color' => '#1db954'],
+    ['code' => 'STARBUCKS', 'name' => 'Starbucks', 'slug' => 'starbucks', 'category' => 'retail', 'image' => 'starbucks.svg', 'color' => '#00704a'],
+    ['code' => 'STEAM', 'name' => 'Steam', 'slug' => 'steam', 'category' => 'gaming', 'image' => 'steam.svg', 'color' => '#171a21'],
+    ['code' => 'TARGET', 'name' => 'Target', 'slug' => 'target', 'category' => 'retail', 'image' => 'target.svg', 'color' => '#cc0000'],
+    ['code' => 'TWITCH', 'name' => 'Twitch', 'slug' => 'twitch', 'category' => 'entertainment', 'image' => 'twitch.svg', 'color' => '#9146ff'],
+    ['code' => 'UBER', 'name' => 'Uber', 'slug' => 'uber', 'category' => 'travel', 'image' => 'uber.svg', 'color' => '#111827'],
+    ['code' => 'UBER_EATS', 'name' => 'Uber Eats', 'slug' => 'uber-eats', 'category' => 'retail', 'image' => 'ubereats.svg', 'color' => '#06c167'],
+    ['code' => 'VISA', 'name' => 'Visa', 'slug' => 'visa', 'category' => 'prepaid', 'image' => 'visa.svg', 'color' => '#1a1f71'],
+];
